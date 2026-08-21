@@ -1,0 +1,22 @@
+node_modules
+.env
+.env.local
+.env.bak-*
+.DS_Store
+dist
+.next
+*.log
+.venv
+__pycache__
+*.pyc
+archive/
+output/
+.pi
+.traditional-rag-storage/
+apps/web/.platform-data/
+apps/web/design-system/
+.superpowers/
+
+# P7-B vendored tokenizer(tokenizer.json 11MB + config, 用 scripts/fetch-tokenizers.sh 下载, 不入库)
+assets/tokenizers/
+eval/route-optimization/.venv/

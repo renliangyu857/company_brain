@@ -1,0 +1,48 @@
+# ============================================================
+# 第二节课 · 企业级 GraphRAG / nano-Gbrain 双链路实战 —— Notebook 运行依赖
+# 用途：运行 lesson.ipynb 中所有【Python 代码 cell】所需的第三方库
+# 版本：全部锁定为 company-brain conda 环境（Python 3.11.15）实测已装版本
+# 说明：标准库（os/asyncio/urllib/hashlib/re/json/collections）无需安装，未列出
+# ============================================================
+
+# --- Notebook 运行环境 ---
+jupyter==1.1.1
+notebook==7.6.0
+ipykernel==7.3.0
+
+# --- 环境变量加载（从 .env 读取数据库连接串 / API Key / embedding 配置）---
+python-dotenv==1.2.2
+
+# --- 连接 PostgreSQL（本课代码用 psycopg2，注意不是 psycopg3）---
+# 用于：§1.5 连库反查、存储表 JOIN 查询
+# -binary 提供预编译二进制，免本地编译
+psycopg2-binary==2.9.12
+
+# --- 数据处理 / 表格展示 ---
+pandas==2.3.3
+
+# --- 调用 LLM 与 embedding（走 OpenRouter，OpenAI 兼容接口）---
+openai==2.44.0
+
+# --- GraphRAG 侧源码：LightRAG（HKUDS/LightRAG）---
+# 必须锁 ==1.5.0，课件 file:line 行号才对得上
+# 装它会自动带上 nano-vectordb / networkx / tiktoken / tenacity / pipmaster / aiohttp 等传递依赖
+lightrag-hku==1.5.0
+
+# ============================================================
+# 安装步骤（conda 环境，Python 3.11，与项目模块保持一致）
+# ------------------------------------------------------------
+#   conda create -n company-brain python=3.11 -y
+#   conda activate company-brain
+#   pip install -r requirements.txt
+#   # 把该环境注册成 Jupyter kernel：
+#   python -m ipykernel install --user --name company-brain --display-name "Company Brain"
+#
+# 运行前提（这些不在本文件范围内，需另行准备）：
+#   1. §1.5 / 存储表连库 SQL：需 PostgreSQL 已启动 + .env 配好 GRAPH_* / NANO_* 连接串，
+#      且库中已启用 pgvector 扩展（是 PG 扩展，不是本文件的 Python 包）。
+#   2. LLM / embedding（openai）：需 .env 里配好 AGENT_* / EMBEDDING_* 相关 Key。
+#   3. GraphRAG 端到端真跑连的是 ff-companybrain 项目里 vendored 的 LightRAG 1.5.0，
+#      无该私有仓库的使用者用 lightrag-hku==1.5.0 拿到同一份源码即可对齐行号。
+#   4. 课件根目录需有 .env 文件（含 GRAPH_* / NANO_* / AGENT_* / EMBEDDING_* 等）。
+# ============================================================

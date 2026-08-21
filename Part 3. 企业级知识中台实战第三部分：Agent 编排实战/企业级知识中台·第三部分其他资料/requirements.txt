@@ -1,0 +1,21 @@
+# ===== 第三节课 · Agent 层课件依赖（版本已锁定并实测可跑）=====
+# 说明：课件早期标注的 langchain 1.2.0 + langgraph 1.0.5 组合，当前 PyPI 已无法装出可用组合
+#   —— 上游 langgraph-prebuilt 后续发版引入了 langgraph 1.0.x 不具备的 ExecutionInfo API，
+#   而 langchain 1.2.0 又硬锁 langgraph<1.1.0，形成死依赖树。
+# 本课改用官方自洽、实测可跑的下列版本（langchain 1.3.14 + langgraph 1.2.9）。
+
+# LangChain / LangGraph 编排核心
+langchain==1.3.14
+langgraph==1.2.9
+langchain-openai==1.3.5
+langgraph-checkpoint-postgres==3.1.0
+
+# 检索后端 / 数据处理 / 记忆落库
+psycopg[binary]==3.3.4
+pandas==2.3.3
+numpy==2.4.6
+requests==2.34.2
+python-dotenv==1.2.2
+
+# Jupyter 内核
+ipykernel==7.3.0

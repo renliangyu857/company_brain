@@ -1,0 +1,283 @@
+{
+  "company": {
+    "name": "智云科技",
+    "en_name": "ZhiYun Tech Co., Ltd.",
+    "founded_year": "2021",
+    "headquarters": "杭州",
+    "total_employees": 312,
+    "departments": [
+      {
+        "dept_id": "D001",
+        "dept_name": "产品与技术中心",
+        "head_name": "林深",
+        "head_title": "CTO 兼联合创始人",
+        "location": "杭州总部 A 栋",
+        "teams": [
+          {
+            "team_id": "T001",
+            "team_name": "检索算法团队",
+            "lead_name": "周岚",
+            "lead_title": "检索算法团队负责人",
+            "focus": "三路召回 + RRF 融合 + pgvector 调优",
+            "members": [
+              {
+                "employee_id": 2147483649,
+                "name": "周岚",
+                "title": "检索算法团队负责人",
+                "email": "zhoulian@zhiyun.tech",
+                "phone": "18800001001",
+                "on_call": true,
+                "join_date": "2021-09-01",
+                "skills": ["pgvector", "RRF", "pg_trgm", "LangChain", "Python"]
+              },
+              {
+                "employee_id": 2147483652,
+                "name": "赵明",
+                "title": "高级算法工程师",
+                "email": "zhaoming@zhiyun.tech",
+                "phone": null,
+                "on_call": false,
+                "join_date": "2022-03-15",
+                "skills": ["向量检索", "重排序 reranking", "LightRAG"]
+              },
+              {
+                "employee_id": 2147483658,
+                "name": "吴晓婷",
+                "title": "算法工程师",
+                "email": "wuxiaoting@zhiyun.tech",
+                "phone": "18800001003",
+                "on_call": false,
+                "join_date": "2023-07-01",
+                "skills": ["混合检索 hybrid search", "Python", "PostgreSQL 16"]
+              }
+            ]
+          },
+          {
+            "team_id": "T002",
+            "team_name": "图谱引擎团队",
+            "lead_name": "苏未",
+            "lead_title": "图谱引擎工程师（技术负责人）",
+            "focus": "GraphCore 开发 + LightRAG 集成 + Apache AGE 运维",
+            "members": [
+              {
+                "employee_id": 2147483661,
+                "name": "苏未",
+                "title": "图谱引擎技术负责人",
+                "email": "suwei@zhiyun.tech",
+                "phone": "18800001004",
+                "on_call": true,
+                "join_date": "2022-01-10",
+                "skills": ["LightRAG", "Apache AGE", "知识图谱", "Python", "FastAPI"]
+              },
+              {
+                "employee_id": 2147483670,
+                "name": "钱磊",
+                "title": "图谱工程师",
+                "email": null,
+                "phone": "18800001005",
+                "on_call": false,
+                "join_date": "2023-11-01",
+                "skills": ["Apache AGE", "图数据库", "Cypher"]
+              }
+            ]
+          },
+          {
+            "team_id": "T003",
+            "team_name": "基础平台与 SRE 团队",
+            "lead_name": "陈昊",
+            "lead_title": "平台运维 SRE 负责人",
+            "focus": "平台稳定性 + 容量规划 + 告警响应",
+            "members": [
+              {
+                "employee_id": 2147483680,
+                "name": "陈昊",
+                "title": "平台运维 SRE 负责人",
+                "email": "chenhao@zhiyun.tech",
+                "phone": "18800001006",
+                "on_call": true,
+                "join_date": "2021-11-15",
+                "skills": ["PostgreSQL 16", "pgvector", "Docker", "Prometheus", "Grafana"]
+              },
+              {
+                "employee_id": 2147483699,
+                "name": "刘嘉乐",
+                "title": "SRE 工程师",
+                "email": "liujiale@zhiyun.tech",
+                "phone": null,
+                "on_call": true,
+                "join_date": "2024-02-01",
+                "skills": ["Kubernetes", "告警系统", "Shell"]
+              }
+            ]
+          },
+          {
+            "team_id": "T004",
+            "team_name": "网关与接入团队",
+            "lead_name": "林深（暂兼）",
+            "lead_title": "CTO 兼代",
+            "focus": "UniGateway 开发 + AgentHub MCP 编排 + Hono 框架",
+            "members": [
+              {
+                "employee_id": 2147483710,
+                "name": "方远",
+                "title": "后端工程师（Hono/TypeScript）",
+                "email": "fangyuan@zhiyun.tech",
+                "phone": "18800001008",
+                "on_call": false,
+                "join_date": "2023-04-18",
+                "skills": ["Hono", "TypeScript", "MCP", "LangGraph"]
+              },
+              {
+                "employee_id": 2147483725,
+                "name": "林思思",
+                "title": "后端工程师（FastAPI/Python）",
+                "email": "linsisi@zhiyun.tech",
+                "phone": "18800001009",
+                "on_call": false,
+                "join_date": "2023-09-01",
+                "skills": ["FastAPI", "Python", "OpenRouter", "LangChain"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "dept_id": "D002",
+        "dept_name": "商业化与客户成功部门",
+        "head_name": "高鹏",
+        "head_title": "企业销售总监",
+        "location": "杭州总部 B 栋",
+        "teams": [
+          {
+            "team_id": "T005",
+            "team_name": "企业销售团队",
+            "lead_name": "高鹏",
+            "lead_title": "企业销售总监",
+            "focus": "大客户商务拓展 + 合同谈判",
+            "members": [
+              {
+                "employee_id": 2147483740,
+                "name": "高鹏",
+                "title": "企业销售总监",
+                "email": "gaopeng@zhiyun.tech",
+                "phone": "18800001010",
+                "on_call": false,
+                "join_date": "2021-10-01",
+                "skills": ["企业销售", "商务谈判", "行业解决方案"]
+              },
+              {
+                "employee_id": 2147483755,
+                "name": "王晨曦",
+                "title": "高级客户经理",
+                "email": "wangchenxi@zhiyun.tech",
+                "phone": null,
+                "on_call": false,
+                "join_date": "2022-06-01",
+                "skills": ["大客户管理", "金融行业"]
+              }
+            ]
+          },
+          {
+            "team_id": "T006",
+            "team_name": "客户成功团队",
+            "lead_name": "郑雪",
+            "lead_title": "客户成功经理（负责人）",
+            "focus": "客户交付 + 续签 + 满意度",
+            "members": [
+              {
+                "employee_id": 2147483770,
+                "name": "郑雪",
+                "title": "客户成功经理",
+                "email": "zhengxue@zhiyun.tech",
+                "phone": "18800001011",
+                "on_call": false,
+                "join_date": "2022-04-01",
+                "skills": ["客户成功", "需求管理", "培训交付"]
+              },
+              {
+                "employee_id": 2147483785,
+                "name": "孙艺",
+                "title": "客户成功专员",
+                "email": "sunyi@zhiyun.tech",
+                "phone": "18800001012",
+                "on_call": false,
+                "join_date": "2024-03-15",
+                "skills": ["客户沟通", "文档编写"]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "products": [
+      {
+        "product_id": "P001",
+        "product_name": "ZhiYun-Brain",
+        "current_version": "v3.2.1",
+        "release_date": "2026-05",
+        "owner": "林深",
+        "tech_stack": ["PostgreSQL 16", "pgvector", "pg_trgm", "Apache AGE", "LightRAG", "OpenRouter", "MinerU", "Hono", "FastAPI", "LangChain", "LangGraph", "MCP"],
+        "modules": [
+          {
+            "module_id": "M001",
+            "module_name": "NanoCore",
+            "cn_name": "纳米脑",
+            "description": "轻量知识链路：页面/chunk/fact + 后台自驱维护",
+            "responsible_team": "T004",
+            "status": "GA"
+          },
+          {
+            "module_id": "M002",
+            "module_name": "ClassicRAG",
+            "cn_name": "经典检索",
+            "description": "传统文档检索：解析→分块→三路召回 RRF + 表格",
+            "responsible_team": "T001",
+            "status": "GA"
+          },
+          {
+            "module_id": "M003",
+            "module_name": "GraphCore",
+            "cn_name": "图谱引擎",
+            "description": "知识图谱，封装 LightRAG，实体+关系抽取",
+            "responsible_team": "T002",
+            "status": "GA"
+          },
+          {
+            "module_id": "M004",
+            "module_name": "UniGateway",
+            "cn_name": "统一网关",
+            "description": "鉴权 + 模块分发",
+            "responsible_team": "T004",
+            "status": "GA"
+          },
+          {
+            "module_id": "M005",
+            "module_name": "AgentHub",
+            "cn_name": "智能体枢纽",
+            "description": "通过 MCP 编排 RAG 工具",
+            "responsible_team": "T004",
+            "status": "Beta",
+            "beta_customers": ["杭州未来制造集团", "云图传媒"]
+          }
+        ]
+      }
+    ],
+    "key_contacts": {
+      "cto": {
+        "name": "林深",
+        "email": "linshen@zhiyun.tech",
+        "employee_id": 2147483648
+      },
+      "sre_lead": {
+        "name": "陈昊",
+        "email": "chenhao@zhiyun.tech",
+        "employee_id": 2147483680
+      },
+      "customer_success": {
+        "name": "郑雪",
+        "email": "zhengxue@zhiyun.tech",
+        "employee_id": 2147483770
+      }
+    }
+  }
+}

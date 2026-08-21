@@ -1,0 +1,44 @@
+# ============================================================
+# 第一节课 · 企业级多 RAG 中台实战 —— Notebook 运行依赖
+# 用途：运行 lesson.ipynb 中所有【Python 代码 cell】所需的第三方库
+# 说明：标准库（os/hashlib/re/math/glob/csv/json/collections）无需安装，未列出
+# ============================================================
+
+# --- Notebook 运行环境 ---
+jupyter>=1.1
+notebook>=7.2
+ipykernel>=6.29
+
+# --- 环境变量加载（读取 .env 里的数据库连接串 / API Key）---
+# 用于：§1.5 连库演示、第4章 MVP（load_dotenv）
+python-dotenv>=1.0
+
+# --- 连接 PostgreSQL（psycopg3，注意不是 psycopg2）---
+# 用于：§1.5 users/sessions/token 反查、§4.10 存储表 JOIN 查询
+# [binary] 提供预编译二进制，免本地编译，安装更顺
+psycopg[binary]>=3.1
+
+# --- 第4章 Native RAG MVP / §4.9 真实数据集端到端 ---
+openai>=1.0        # 调用 qwen3-embedding-8b（走 OpenRouter，OpenAI 兼容接口）
+pymupdf>=1.24      # PDF 解析（§4.9 用本地近似 MinerU 的处理逻辑）
+openpyxl>=3.1      # 读取 Excel 表格（§4.9 结构化数据入库）
+
+# --- §4.6.3 / §4.9 真连库检索与真实入库 ---
+requests>=2.31     # 调用统一 API 的 /traditional/sources /traditional/documents 接口
+
+# ============================================================
+# 安装步骤（conda 环境，Python 3.11，与项目模块保持一致）
+# ------------------------------------------------------------
+#   conda create -n company-brain python=3.11 -y
+#   conda activate company-brain
+#   pip install -r requirements.txt
+#   # 把该环境注册成 Jupyter kernel：
+#   python -m ipykernel install --user --name company-brain --display-name "Company Brain"
+#
+# 运行前提（这些不在本文件范围内，需另行准备）：
+#   1. 第0章的 `!bun run ...` 是【外部终端命令】，需要 bun + uv（项目工具链，见课件 0.2），
+#      不由本 requirements 提供，也不在 conda Python 环境里执行。
+#   2. §1.5 / §4.10 的连库 SQL：需 PostgreSQL 已启动 + .env 配好 *_DATABASE_URL。
+#   3. embedding（openai）：需 .env 里配 OPENROUTER_API_KEY；pymupdf/openpyxl 无需 key。
+#   4. 课件根目录需有 .env 文件（含 DATABASE_URL / OPENROUTER_API_KEY 等）。
+# ============================================================
